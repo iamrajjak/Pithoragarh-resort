@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://pithoragarhresort.com/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://pithoragarhresort.com/images/hero-night.jpg</image:loc>
+      <image:title>Pithora Garh Hotel &amp; Resort Jodhpur Night View</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pithoragarhresort.com/images/hotel-entrance-welcome.jpg</image:loc>
+      <image:title>Pithora Garh Royal Entrance &amp; Folk Welcome</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pithoragarhresort.com/images/room-photo-1.jpg</image:loc>
+      <image:title>Deluxe AC Room at Pithora Garh Hotel Jodhpur</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pithoragarhresort.com/images/room-photo-3.jpg</image:loc>
+      <image:title>Executive Suite at Pithora Garh Hotel Jodhpur</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pithoragarhresort.com/images/cultural-live-night.jpg</image:loc>
+      <image:title>Live Rajasthani Cultural Night at Pithora Garh Resort</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pithoragarhresort.com/images/wedding-banquet-lawn.jpg</image:loc>
+      <image:title>Grand Wedding Lawn at Pithora Garh Resort Jodhpur</image:title>
+    </image:image>
+  </url>
+</urlset>
