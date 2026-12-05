@@ -87,7 +87,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // ===== BOOKING FORM SUBMIT — WhatsApp Direct =====
-const WHATSAPP_NUMBER = '919509279250'; // Hotel WhatsApp number
+const WHATSAPP_NUMBER = '919509279525'; // Hotel WhatsApp number
 
 function submitBooking(event, type) {
   event.preventDefault();
